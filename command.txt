@@ -1,0 +1,9 @@
+echo "# my-first-github" >> README.md
+
+git init # one time each project to start git
+
+git add . # sob gula file add kora
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/rezowan-kabir/my-first-github.git
+git push -u origin main
